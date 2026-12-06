@@ -2,6 +2,8 @@
 
 [![GitHub release](https://img.shields.io/github/v/release/Meowtys/loyverse-printer-relay)](https://github.com/Meowtys/loyverse-printer-relay/releases/latest)
 [![License](https://img.shields.io/github/license/Meowtys/loyverse-printer-relay)](LICENSE)
+![Python 3](https://img.shields.io/badge/python-3-blue?logo=python&logoColor=white)
+![Platform: Windows](https://img.shields.io/badge/platform-Windows-0078D6)
 
 Print receipts from **Loyverse POS running in BlueStacks** to a **USB thermal printer installed on Windows** (tested with the Xprinter XP-80).
 
