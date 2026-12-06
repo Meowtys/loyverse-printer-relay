@@ -1,5 +1,7 @@
 # Loyverse Printer Relay
 
+[![GitHub release](https://img.shields.io/github/v/release/Meowtys/loyverse-printer-relay)](https://github.com/Meowtys/loyverse-printer-relay/releases/latest)
+
 Print receipts from **Loyverse POS running in BlueStacks** to a **USB thermal printer installed on Windows** (tested with the Xprinter XP-80).
 
 BlueStacks can't see USB printers that are installed in Windows. Loyverse can, however, print to a network (Ethernet) printer on port 9100. This small script listens on port 9100 on your PC and passes the raw ESC/POS data straight to the Windows printer.
